@@ -3,7 +3,8 @@ const { TASK_COMPILE_GET_COMPILATION_TASKS } = require("hardhat/builtin-tasks/ta
 import { subtask } from "hardhat/config"
 import * as path from "path";
 
-let TASK_CREATE_UNISWAPV3_ARTIFACT = ''
+// Task to copy Uniswap V3 artifacts from node_modules to build output
+const TASK_CREATE_UNISWAPV3_ARTIFACT = 'create-uniswapv3-artifact'
 
 subtask(
     TASK_COMPILE_GET_COMPILATION_TASKS,
